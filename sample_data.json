@@ -1,0 +1,37 @@
+[
+  {
+    "subject": "IT5",
+    "topic": "FastAPI CRUD Endpoints",
+    "duration_minutes": 60,
+    "focus_rating": 4,
+    "study_date": "2026-12-10"
+  },
+  {
+    "subject": "IT5",
+    "topic": "SQLAlchemy Models and SQLite Setup",
+    "duration_minutes": 90,
+    "focus_rating": 5,
+    "study_date": "2026-12-11"
+  },
+  {
+    "subject": "IT5",
+    "topic": "Pydantic Input Validation",
+    "duration_minutes": 45,
+    "focus_rating": 3,
+    "study_date": "2026-12-12"
+  },
+  {
+    "subject": "Data Structures",
+    "topic": "Trees and Binary Search",
+    "duration_minutes": 75,
+    "focus_rating": 4,
+    "study_date": "2026-12-12"
+  },
+  {
+    "subject": "Database Systems",
+    "topic": "Normalization and Joins",
+    "duration_minutes": 50,
+    "focus_rating": 4,
+    "study_date": "2026-12-13"
+  }
+]
